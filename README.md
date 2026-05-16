@@ -34,6 +34,8 @@ chattr +i <INSTANCE> afterwards
 
 ## lindelock structure
 
+```shell
+
 ARCHIVE/
 ├── ADULT
 ├── DISTRO
@@ -119,6 +121,7 @@ ARCHIVE/
         ├── public_research
         ├── public_videos
         └── public_webpages
+```
 
 ## Users/Groups (generic)
 

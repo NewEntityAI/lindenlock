@@ -1,6 +1,8 @@
 # lindenlock
 LindenLock™ is the default distributed ARCHIVE for systems running New Entity AI™.
 
+To see about New Entity AI™ view [Link text](https://NewEntity.ai "New Entity AI™")
+
 ## Understanding the ARCHIVE
 
 The basic Directory Definitions within the IPDVC™ take on the following conventions:

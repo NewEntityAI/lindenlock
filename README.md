@@ -10,11 +10,6 @@ The basic Directory Definitions within the IPDVC™ take on the following conven
 
 An onverview is provided of each section according toe following format
 
-## Generic structure
-
-- ARCHIVE
-- - 
-
 ## Additional Information
 * All base level directories are set to be immutable: That means nothing can be added to the first level of the archive and before.
 * If you want to alter this, please use:
